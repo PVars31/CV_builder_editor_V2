@@ -1,0 +1,9 @@
+{
+  "json_file":    "web_resume_de.json",
+  "output_name":  "Varshith_Palla_Lebenslauf",
+  "language":     "de",
+  "company":      "",
+  "theme":        "light",
+  "generate_pdf": true,
+  "pdf_engine":   "auto"
+}

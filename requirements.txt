@@ -1,0 +1,3 @@
+jinja2          # HTML template rendering
+playwright      # PDF export (primary engine) — run: python -m playwright install chromium
+weasyprint      # PDF export (fallback engine) — may need system libs on Linux
